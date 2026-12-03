@@ -1,0 +1,15 @@
+use_default_settings: true
+
+general:
+  instance_name: "Personal SearXNG"
+  contact_url: "http://127.0.0.1:8080/"
+server:
+  secret_key: "REPLACE_WITH_YOUR_SECRET"
+  limiter: false
+  public_instance: false
+
+search:
+  safe_search: 0
+  formats:
+    - html
+    - json
